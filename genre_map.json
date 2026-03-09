@@ -1,0 +1,8 @@
+{
+    "romantic": ["Romance", "Drama"],
+    "sad": ["Drama"],
+    "funny": ["Comedy"],
+    "thriller": ["Thriller", "Horror", "Mystery"],
+    "exciting": ["Action", "Adventure", "Thriller"],
+    "chill": ["Drama", "Comedy"]
+}
